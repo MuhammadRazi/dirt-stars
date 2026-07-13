@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Dirt Stars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sb-logo">DIRT <span class="g">STARS</span></div>
+  <div class="sb-tag">Landscaping &middot; Roofing<br>Snow removal &middot; Equipment</div>
+  <nav class="sb-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="sb-bottom">
+    <span class="sb-phone">(204) 724-0192</span>
+    <a href="contact.html" class="sb-cta">Free quote</a>
+  </div>
+</aside>
+
+<div class="topbar">
+  <div class="sb-logo">DIRT <span style="color:var(--green);">STARS</span></div>
+  <div style="display:flex; align-items:center; gap:14px;">
+    <a href="contact.html" class="sb-cta">Quote</a>
+    <button class="menu-toggle" aria-label="Menu">&#9776;</button>
+  </div>
+</div>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main class="main">
+
+  <section class="page-hero wrap">
+    <span class="eyebrow">Recent work</span>
+    <h1>Projects around<br>Brandon &amp; area.</h1>
+    <p>A look at landscaping, roofing, and equipment jobs completed nearby.</p>
+  </section>
+
+  <section class="wrap" style="padding-bottom:100px;">
+    <div class="filters reveal">
+      <button class="filter-btn active" data-filter="all">All work</button>
+      <button class="filter-btn" data-filter="landscaping">Landscaping</button>
+      <button class="filter-btn" data-filter="roofing">Roofing</button>
+      <button class="filter-btn" data-filter="equipment">Equipment</button>
+      <button class="filter-btn" data-filter="snow">Snow removal</button>
+    </div>
+    <div class="masonry reveal">
+      <div class="masonry-item h2" data-cat="landscaping"><div class="overlay"><span class="cat">Pool pad levelling</span><div class="place">Brandon, MB</div></div></div>
+      <div class="masonry-item h1" data-cat="roofing"><div class="overlay"><span class="cat">Roof replacement</span><div class="place">Brandon, MB</div></div></div>
+      <div class="masonry-item h3" data-cat="landscaping"><div class="overlay"><span class="cat">Brick patio sidewalk</span><div class="place">Brandon, MB</div></div></div>
+      <div class="masonry-item h1" data-cat="equipment"><div class="overlay"><span class="cat">Mini track loader</span><div class="place">On-site work</div></div></div>
+      <div class="masonry-item h2" data-cat="snow"><div class="overlay"><span class="cat">Snow removal</span><div class="place">Southwest Manitoba</div></div></div>
+      <div class="masonry-item h3" data-cat="landscaping"><div class="overlay"><span class="cat">Scooter sidewalk</span><div class="place">Souris, MB</div></div></div>
+      <div class="masonry-item h1" data-cat="equipment"><div class="overlay"><span class="cat">Mini backhoe</span><div class="place">On-site work</div></div></div>
+      <div class="masonry-item h2" data-cat="roofing"><div class="overlay"><span class="cat">Shingle repair</span><div class="place">Brandon, MB</div></div></div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="wrap">
+      <h2>Like what you see?</h2>
+      <p>Let's talk about your project.</p>
+      <a href="contact.html" class="btn btn-green">Request a free quote</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot-bottom">
+      <span>&copy; 2026 Dirt Stars Landscaping &amp; Snow Removal.</span>
+      <span>Website by BizzBooster</span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
